@@ -1,6 +1,6 @@
 # Book template
 
-[![Generic badge](https://img.shields.io/badge/Version-5.3.0-cornflowerblue.svg)](https://github.com/maucejo/bookly/releases/tag/5.3.0)
+[![Generic badge](https://img.shields.io/badge/Version-5.3.1-cornflowerblue.svg)](https://github.com/maucejo/bookly/releases/tag/5.3.1)
 [![MIT License](https://img.shields.io/badge/License-MIT-forestgreen)](https://github.com/maucejo/bookly/blob/main/LICENSE)
 [![Stable documentation](https://img.shields.io/badge/docs-stable-mediumpurple)](https://maucejo.github.io/bookly/)
 
@@ -17,7 +17,7 @@ This section provides the minimal amount of information to get started with the 
 To use the `bookly` template, you need to include the following line at the beginning of your typ file:
 
 ```typ
-#import "@preview/bookly:5.3.0": *
+#import "@preview/bookly:5.3.1": *
 ```
 
 After importing `bookly`, you have to initialize the template by a show rule with the `#bookly()` command.

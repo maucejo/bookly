@@ -1,4 +1,4 @@
-#import "@preview/bookly:5.3.0": *
+#import "@preview/bookly:5.3.1": *
 // #import "../../src/bookly.typ": *
 
 // #show: chapter.with(title: "Abstract", toc: false)

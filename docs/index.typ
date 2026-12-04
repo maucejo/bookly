@@ -101,7 +101,7 @@ Writing a book involves much more than typesetting chapters. Bookly takes care o
 Import the template, initialize it with a show rule and start writing:
 
 ```typ
-#import "@preview/bookly:5.3.0": *
+#import "@preview/bookly:5.3.1": *
 
 #show: bookly.with(
   title: "My book",

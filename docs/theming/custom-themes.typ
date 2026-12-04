@@ -59,7 +59,7 @@ To implement a custom theme, you have to define a function that includes the `sh
 
 ```typ
 // my-theme.typ
-#import "@preview/bookly:5.3.0": *
+#import "@preview/bookly:5.3.1": *
 
 #let my-theme(colors: default-colors, it) = {
   // Heading level 1 style (chapters)
@@ -108,7 +108,7 @@ To implement a custom theme, you have to define a function that includes the `sh
 
 Then, you can initialize the template with your custom theme as follows:
 ```typ
-#import "@preview/bookly:5.3.0": *
+#import "@preview/bookly:5.3.1": *
 #import "my-theme.typ": custom-theme
 
 #show: bookly.with(
@@ -124,7 +124,7 @@ Then, you can initialize the template with your custom theme as follows:
 
 Because a theme is a plain dictionary, you can reuse and combine elements of the existing themes in the definition of your own theme. The functions of a theme are accessible using the pattern `theme-name.key`. For example:
 ```typ
-#import "@preview/bookly:5.3.0": *
+#import "@preview/bookly:5.3.1": *
 
 #let custom = (
   theme: pretty.theme,
