@@ -215,29 +215,26 @@
         }
     ]
 
-    let version-info = if version-usage != none {text(size: 0.85em)[#version-usage \ #sym.copyright #states.author.get(), #year.]} else {text(size: 0.85em)[#states.localization.get().version-usage \ #sym.copyright #states.author.get(), #year.]}
-
+    let version-text = if version-usage != none {
+      version-usage
+    } else {
+      states.localization.get().version-usage
+    }
+    let copyright-text = if copyright != none {
+      copyright
+    } else {
+      [#sym.copyright #states.author.get(), #year.]
+    }
+    let version-info = text(size: 0.85em)[#version-text \ #copyright-text]
     let height-ver = measure(version-info).height
 
     if logo != none {
       set image(width: 35%)
-      place(bottom + center, dy: -(height-ver + 8em), logo)
+      place(bottom + center, dy: -(height-ver + 4em), logo)
     }
 
     v(1fr)
-    if version-usage != none {
-      text(size: 0.85em)[#version-usage]
-    } else {
-      text(size: 0.85em)[#states.localization.get().version-usage]
-    }
-
-    if copyright != none {
-      v(0.5em)
-      text(size: 0.85em)[#copyright]
-    } else {
-      v(0.5em)
-      text(size: 0.85em)[#sym.copyright #states.author.get(), #year.]
-    }
+    version-info
   }
 
   title-page
