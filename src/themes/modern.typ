@@ -118,7 +118,7 @@
     if it.dest.starts-with("https://") or it.dest.starts-with("http://") {
       text(fill: colors.primary, it)
     } else if it.dest.starts-with("mailto:") {
-      text(fill: colors.primary, it.dest.slice(7))
+      text(fill: colors.primary, it)
     } else {
       it
     }
