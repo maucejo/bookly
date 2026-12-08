@@ -32,7 +32,7 @@ Based on this structure, the `main.typ` file could look like this:
 
 ```typ
 // main.typ
-#import "@preview/bookly:5.3.1": *
+#import "@preview/bookly:5.3.2": *
 
 #show: bookly.with(...)
 

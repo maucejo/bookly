@@ -81,7 +81,7 @@ Bookly provides two functions to create title pages, one for a book and one for 
   author: "Mathieu Aucejo",
   title-page: book-title-page(
     subtitle: "User's guide",
-    edition: "Version 5.3.1",
+    edition: "Version 5.3.2",
     series: "Typst book series",
     institution: "Typst community",
     cover: image("images/bookly-logo.png", width: 45%),

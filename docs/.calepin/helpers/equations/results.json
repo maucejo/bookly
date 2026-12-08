@@ -1,8 +1,8 @@
 {
   "schema": 3,
-  "calepin_version": "0.0.61",
+  "calepin_version": "0.0.65",
   "input": "helpers/equations.typ",
-  "generation": "a08f54cd1a3476cc-1349cde127705c16",
+  "generation": "1ca280b95f2d2a64-1349cde127705c16",
   "store": {},
   "chunks": {}
 }

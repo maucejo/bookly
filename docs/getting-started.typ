@@ -13,7 +13,7 @@ This section gives an overview of the general usage of the Bookly template. It c
 To use the `bookly` template, you need to include the following line at the beginning of your `typ` file:
 
 ```typ
-#import "@preview/bookly:5.3.1": *
+#import "@preview/bookly:5.3.2": *
 ```
 
 #calepin.elements.callout(kind: "warning")[
@@ -78,6 +78,7 @@ Supported languages:
 - `"de"`: German
 - `"it"`: Italian
 - `"pt"`: Portuguese
+- `"ru"`: Russian
 - `"es"`: Spanish
 ]
 
@@ -119,7 +120,7 @@ If `part-numbering` is set to `none`, the parts are not numbered. If it is set t
 = Initialization example
 
 ```typ
-#import "@preview/bookly:5.3.1": *
+#import "@preview/bookly:5.3.2": *
 
 #show: bookly.with(
   author: "Author Name",

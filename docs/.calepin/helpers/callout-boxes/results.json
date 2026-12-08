@@ -1,8 +1,8 @@
 {
   "schema": 3,
-  "calepin_version": "0.0.61",
+  "calepin_version": "0.0.65",
   "input": "helpers/callout-boxes.typ",
-  "generation": "f0a2cdddc3c21628-1349cde127705c16",
+  "generation": "112ca2a20f31b596-1349cde127705c16",
   "store": {},
   "chunks": {}
 }

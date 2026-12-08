@@ -89,10 +89,18 @@ aside nav summary:hover {
 aside nav details a[aria-current="page"] {
   color: var(--calepin-color-link);
   padding: 0rem 0rem 0em 0.25rem;
-} */
+}
 
 .calepin-website-sidebar-link {
     color: var(--calepin-color-link);
+}
+
+/* Calepin resets sidebar links to `color: inherit` on :visited/:hover/:focus */
+.calepin-website-sidebar a:visited,
+.calepin-website-sidebar a:hover,
+.calepin-website-sidebar a:focus,
+.calepin-website-sidebar a:active {
+  color: var(--calepin-color-link);
 }
 
 .calepin-website-sidebar-link a {

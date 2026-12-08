@@ -101,7 +101,7 @@ Writing a book involves much more than typesetting chapters. Bookly takes care o
 Import the template, initialize it with a show rule and start writing:
 
 ```typ
-#import "@preview/bookly:5.3.1": *
+#import "@preview/bookly:5.3.2": *
 
 #show: bookly.with(
   title: "My book",
@@ -139,7 +139,7 @@ Bookly comes with a set of helpers for common tasks:
 
 = Multilingual
 
-The template is localized in English, Chinese, French, German, Italian, Portuguese and Spanish. To add another language, provide a JSON dictionary of terms.
+The template is localized in English, Chinese, French, German, Italian, Portuguese, Russian and Spanish. To add another language, provide a JSON dictionary of terms.
 
 = Why choose Bookly?
 
