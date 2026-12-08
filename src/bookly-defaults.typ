@@ -29,7 +29,7 @@
   tufte: state("tufte", false),
 )
 
-#let default-language = ("en", "de", "fr",  "es", "it", "pt", "zh")
+#let default-language = ("en", "de", "fr", "es", "it", "pt", "zh", "ru")
 
 #let default-config-options = (
   part-numbering: "1",
