@@ -80,7 +80,6 @@
   gap: 1em,
   numbering: n => {numbering(states.num-pattern-fig.get(), counter(heading).get().first() , n)},
   numbering-sub-ref: (m, n) => {numbering(states.num-pattern-subfig.get(), counter(heading).get().first(), m, n)},
-  supplement: fig-supplement,
   show-sub: it => {set figure.caption(position: bottom); it}
 )
 

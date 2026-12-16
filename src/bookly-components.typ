@@ -54,7 +54,6 @@
 
   // Figure numbering
   show figure.where(kind: image): set figure(
-    supplement: fig-supplement,
     numbering: numbering-fig,
     gap: 1.5em
   )

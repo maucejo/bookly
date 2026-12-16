@@ -1,5 +1,3 @@
-#let fig-supplement = [Figure]
-
 #let states = (
   alt-margins: state("alt-margins", false),
   author: state("author", none),
